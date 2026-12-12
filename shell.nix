@@ -4,6 +4,7 @@ pkgs.mkShell {
   buildInputs = [
     pkgs.kind
     pkgs.kubectl
+    pkgs.minikube
   ];
 
   shellHook = ''
