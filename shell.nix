@@ -9,7 +9,7 @@ pkgs.mkShell {
 
   shellHook = ''
     unset TZ
-    if [[ $- == "i" ]]; then
+    if [[ $- == *i* ]]; then
       exec zsh
     fi
   '';
