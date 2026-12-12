@@ -1,6 +1,6 @@
 # k8s-crash-course
 
-Learning Kubernetes
+Learning Kubernetes, using [roadmap.sh/kubernetes](https://roadmap.sh/kubernetes) as a guide.
 
 ## Setup
 
