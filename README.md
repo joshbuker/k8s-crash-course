@@ -14,6 +14,22 @@ Learning Kubernetes, using [roadmap.sh/kubernetes](https://roadmap.sh/kubernetes
 minikube start
 ```
 
+## Useful Commands
+
+### Config management
+
+Apply config
+
+```sh
+kubectl apply -f path/filename.yml
+```
+
+Unapply / delete config
+
+```sh
+kubectl delete -f path/filename.yml
+```
+
 ## Check status
 
 ```sh
