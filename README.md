@@ -58,6 +58,9 @@ kubectl get deployments
 kubectl rollout history deployment/nginx-deployment
 ```
 
+> [!warning]
+> It sounds like if you're using config files and kubectl apply, it's better to revert the underlying config (e.g. revert git commit) and rerunning apply instead.
+
 ```sh
 kubectl rollout undo deployment/nginx-deployment
 ```
