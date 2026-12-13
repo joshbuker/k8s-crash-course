@@ -20,6 +20,9 @@ minikube start
 
 Apply config
 
+> [!tip]
+> Apparently you can use the entire folder, not just a specific file
+
 ```sh
 kubectl apply -f path/filename.yml
 ```
