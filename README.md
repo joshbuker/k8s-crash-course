@@ -33,8 +33,31 @@ Unapply / delete config
 kubectl delete -f path/filename.yml
 ```
 
-## Check status
+### Check status
 
 ```sh
 minikube status
+```
+
+Deployments will probably be the most important status checker, shows replica count, age, availability, and I think how many pods are up-to-date when doing a rolling update.
+
+```sh
+kubectl get deployments
+```
+
+### Manage/undo rollouts
+
+> [!note]
+> Looks like the deployment/ is a prefix for all deployments. To see a list of existing deployments, one method is to use:
+>
+> ```sh
+> kubectl describe deployments
+> ```
+
+```sh
+kubectl rollout history deployment/nginx-deployment
+```
+
+```sh
+kubectl rollout undo deployment/nginx-deployment
 ```
