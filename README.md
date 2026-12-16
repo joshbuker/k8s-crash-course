@@ -7,11 +7,19 @@ Learning Kubernetes, using [roadmap.sh/kubernetes](https://roadmap.sh/kubernetes
 - https://roadmap.sh/kubernetes
 - https://kubernetes.io/docs/tutorials/kubernetes-basics/deploy-app/deploy-intro/
 - https://kubernetes.io/docs/tutorials/hello-minikube/
+- https://kind.sigs.k8s.io/
+- https://kind.sigs.k8s.io/docs/user/ingress/
 
 ## Setup
 
 ```sh
 minikube start
+```
+
+If using kind:
+
+```sh
+kind create cluster
 ```
 
 ## Useful Commands
@@ -64,3 +72,11 @@ kubectl rollout history deployment/nginx-deployment
 ```sh
 kubectl rollout undo deployment/nginx-deployment
 ```
+
+## Known issues
+
+### Kind doesn't spin up properly
+
+I couldn't get kind to actually spin up the ingress example when I tried it. It failed to designate an IP, and the example commands for checking that it was running all failed, even after 10+ minutes. I currently lack the experience to diagnose why minikube worked without any issue, while kind failed. I'm suspecting it might be something about the network/VPN I was using at the time, but unknown.
+
+It looks like kind mostly just uses kubectl for managing the cluster, so hopefully it will be a non-issue, and minikube will suffice for local testing and learning of kubernetes.
